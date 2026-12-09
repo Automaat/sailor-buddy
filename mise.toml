@@ -1,7 +1,7 @@
 [tools]
 go = "1.27.5"
 node = "26"
-golangci-lint = "2.15.0"
+golangci-lint = "2.16.0"
 "go:github.com/sqlc-dev/sqlc/cmd/sqlc" = "v1.31.1"
 "go:github.com/air-verse/air" = "v1.67.5"
 "go:go.uber.org/nilaway/cmd/nilaway" = "v0.0.0-20260515015210-fd187751154f"
