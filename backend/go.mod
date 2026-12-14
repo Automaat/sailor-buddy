@@ -5,7 +5,7 @@ go 1.27
 toolchain go1.27.5
 
 require (
-	cloud.google.com/go/auth v0.24.6
+	cloud.google.com/go/auth v0.24.7
 	firebase.google.com/go/v4 v4.23.0
 	github.com/chromedp/chromedp v0.24.8
 	github.com/danielgtaylor/huma/v2 v2.41.0
