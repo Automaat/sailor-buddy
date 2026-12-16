@@ -6,7 +6,7 @@ golangci-lint = "2.16.0"
 "go:github.com/air-verse/air" = "v1.67.7"
 "go:go.uber.org/nilaway/cmd/nilaway" = "v0.0.0-20261216182551-63d69da2df3d"
 "go:golang.org/x/vuln/cmd/govulncheck" = "v1.11.0"
-"npm:firebase-tools" = "15.39.0"
+"npm:firebase-tools" = "15.40.0"
 
 [tasks.dev]
 description = "Start full stack via docker-compose (backend + frontend hot reload)"
