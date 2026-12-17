@@ -2,7 +2,7 @@ FROM node:26-alpine
 
 RUN apk add --no-cache openjdk17-jre-headless
 
-ARG FIREBASE_TOOLS_VERSION=15.40.0
+ARG FIREBASE_TOOLS_VERSION=16.0.0
 
 RUN npm install -g firebase-tools@${FIREBASE_TOOLS_VERSION}
 
