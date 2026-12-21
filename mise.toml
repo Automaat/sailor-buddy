@@ -4,7 +4,7 @@ node = "26"
 golangci-lint = "2.16.0"
 "go:github.com/sqlc-dev/sqlc/cmd/sqlc" = "v1.31.1"
 "go:github.com/air-verse/air" = "v1.68.0"
-"go:go.uber.org/nilaway/cmd/nilaway" = "v0.0.0-20261221004035-00e971aeb6f6"
+"go:go.uber.org/nilaway/cmd/nilaway" = "v0.0.0-20261221013447-adfa1f863cc3"
 "go:golang.org/x/vuln/cmd/govulncheck" = "v1.11.0"
 "npm:firebase-tools" = "16.0.1"
 
